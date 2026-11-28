@@ -1,0 +1,1 @@
+O filtro de Kalman é um algoritmo matemático criado por Rudolph Kalman, que estima o estado real de um sistema dinâmico combinando previsões do modelo e medições ruidosas, usando um processo de predição e atualização para minimizar a incerteza.
